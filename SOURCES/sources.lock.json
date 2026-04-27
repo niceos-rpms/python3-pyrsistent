@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pyrsistent-0.20.0.tar.gz",
+      "gost12": "931d613b0b307f315ad7e52ede7aa1d3a0b4003cc3d5e2fe60e50626ab6cfbc1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pyrsistent-0.20.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/ce/3a/5031723c09068e9c8c2f0bc25c3a9245f2b1d1aea8396c787a408f2b95ca/pyrsistent-0.20.0.tar.gz",
+      "sha256": "4c48f78f62ab596c679086084d0dd13254ae4f3d6c72a83ffdf5ebdef8f265a4",
+      "size": 103642,
+      "token": "https://files.pythonhosted.org/packages/ce/3a/5031723c09068e9c8c2f0bc25c3a9245f2b1d1aea8396c787a408f2b95ca/pyrsistent-0.20.0.tar.gz",
+      "wanted": "pyrsistent-0.20.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pyrsistent",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.20.0-1",
+    "name": "python3-pyrsistent",
+    "release": "1",
+    "version": "0.20.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pyrsistent.spec",
+    "gost12": "b2d16951a19132a66f0b1af3d8e7918a72f918426b743e2511e739cf36d24c5b",
+    "preprocessed_sha256": "bb13f4badc600ae3f6f2f9970465036c31be044b346924466bf8d78e06c0f695",
+    "sha256": "00587e41fd02831154a9c52862dc24b521518801eec55ad3af446ee5c10772cb"
+  }
+}

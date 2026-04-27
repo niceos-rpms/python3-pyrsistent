@@ -1,0 +1,108 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pyrsistent:python3-pyrsistent:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-attrs",
+      "python3-devel",
+      "python3-hypothesis",
+      "python3-libs",
+      "python3-setuptools",
+      "python3-six",
+      "python3-sortedcontainers",
+      "python3-xml"
+    ],
+    "Requires": [
+      "python3",
+      "python3-attrs",
+      "python3-libs"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pyrsistent@0.20.0",
+    "purl_rpm": "pkg:rpm/python3-pyrsistent@0.20.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pyrsistent",
+      "version": "0.20.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "db93cfab3e9e7544b3aaef0c1578fbdc3c5b710644034ca9a23a77497920266c",
+  "metadata_format": 2,
+  "package_dir": "python3-pyrsistent",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pyrsistent.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pyrsistent-0.20.0.tar.gz",
+        "gost12": "931d613b0b307f315ad7e52ede7aa1d3a0b4003cc3d5e2fe60e50626ab6cfbc1",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pyrsistent-0.20.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/ce/3a/5031723c09068e9c8c2f0bc25c3a9245f2b1d1aea8396c787a408f2b95ca/pyrsistent-0.20.0.tar.gz",
+        "sha256": "4c48f78f62ab596c679086084d0dd13254ae4f3d6c72a83ffdf5ebdef8f265a4",
+        "size": 103642,
+        "token": "https://files.pythonhosted.org/packages/ce/3a/5031723c09068e9c8c2f0bc25c3a9245f2b1d1aea8396c787a408f2b95ca/pyrsistent-0.20.0.tar.gz",
+        "wanted": "pyrsistent-0.20.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.20.0-1",
+    "gost12": "b2d16951a19132a66f0b1af3d8e7918a72f918426b743e2511e739cf36d24c5b",
+    "license": "MIT AND BSD-3-Clause",
+    "name_tag": "python3-pyrsistent",
+    "preprocessed_sha256": "bb13f4badc600ae3f6f2f9970465036c31be044b346924466bf8d78e06c0f695",
+    "release": "1",
+    "sha256": "00587e41fd02831154a9c52862dc24b521518801eec55ad3af446ee5c10772cb",
+    "summary": "Persistent/Functional/Immutable data structures",
+    "url": "https://pypi.org/project/pyrsistent",
+    "version": "0.20.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pyrsistent"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-pyrsistent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyrsistent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.20.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "00587e41fd02831154a9c52862dc24b521518801eec55ad3af446ee5c10772cb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "db93cfab3e9e7544b3aaef0c1578fbdc3c5b710644034ca9a23a77497920266c"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyrsistent@0.20.0-1",
+      "type": "library",
+      "version": "0.20.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4c48f78f62ab596c679086084d0dd13254ae4f3d6c72a83ffdf5ebdef8f265a4"
+        }
+      ],
+      "name": "pyrsistent-0.20.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/ce/3a/5031723c09068e9c8c2f0bc25c3a9245f2b1d1aea8396c787a408f2b95ca/pyrsistent-0.20.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pyrsistent-0.20.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pyrsistent",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pyrsistent"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyrsistent"
+        }
+      ],
+      "purl": "pkg:pypi/pyrsistent@0.20.0",
+      "type": "library",
+      "version": "0.20.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pyrsistent"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-pyrsistent",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyrsistent"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.20.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "00587e41fd02831154a9c52862dc24b521518801eec55ad3af446ee5c10772cb"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "db93cfab3e9e7544b3aaef0c1578fbdc3c5b710644034ca9a23a77497920266c"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyrsistent@0.20.0-1",
+      "type": "library",
+      "version": "0.20.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
